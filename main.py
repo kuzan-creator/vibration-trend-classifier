@@ -1,3 +1,6 @@
+# Vibration trend classifier: log-domain values, floor removal via the
+# largest low-value gap, then a binned change-point scan (spike/step/rise)
+# to classify the trend and estimate the onset time.
 import json,os
 from statistics import median as M
 from math import log10 as G,sqrt as W
